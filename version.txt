@@ -1,1 +1,9 @@
-1.95.0
+1.96.0
+https://github.com/warpscr1pt/Customisator/releases
+ru: Кнопка «Обновить»: мод сам скачает новую версию
+ru: Скачай эту версию руками в последний раз
+en: The Update button: the mod can now fetch new versions itself
+en: Download this one by hand for the last time
+#file Customisator-1.96.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 11340024 4060e53274b5a6a9dee03a57d3c3d953835ceada6560193211debd6121d18ed0 fVM5KXQvL0y0-LZGPr2zvRGqKChFnVVmlIhTQIYjBCUbI0dSmGPAWUcBIr7vu107xVW2Q1SmqRDr8ar-k_PaCA
+#file Customisator-1.96.0-mc26.2.jar 26.2 11339192 933a4b4e91bdcaf595f5e159d6bcf470ff215fc4daa6c4092caee867ebd7d219 As2k7cgMXZcRhSo4LkWzioL4CspZ9QLQvB0r6_1QKQrImfSzFXE3jzZw0_KSdRDqr9YRrY4Y9XBrqdyGn6_xCA
+#file Customisator-1.96.0-mc26.3.jar 26.3 11342362 6a644c9eed39e1c745d6894700fd5a18d387b4d11e1a3a7ae6650de2798881d2 q9oH-d4-8k8rWhTGkc-DinVMKjII9zIIPs0nDH4Nv8WBwQ21VHZnwEplGJ79CmB-3-5d8IpRf2crdkMurgtOBw
