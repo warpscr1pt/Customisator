@@ -1,9 +1,15 @@
-1.96.0
+1.97.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Кнопка «Обновить»: мод сам скачает новую версию
-ru: Скачай эту версию руками в последний раз
-en: The Update button: the mod can now fetch new versions itself
-en: Download this one by hand for the last time
-#file Customisator-1.96.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 11340024 4060e53274b5a6a9dee03a57d3c3d953835ceada6560193211debd6121d18ed0 fVM5KXQvL0y0-LZGPr2zvRGqKChFnVVmlIhTQIYjBCUbI0dSmGPAWUcBIr7vu107xVW2Q1SmqRDr8ar-k_PaCA
-#file Customisator-1.96.0-mc26.2.jar 26.2 11339192 933a4b4e91bdcaf595f5e159d6bcf470ff215fc4daa6c4092caee867ebd7d219 As2k7cgMXZcRhSo4LkWzioL4CspZ9QLQvB0r6_1QKQrImfSzFXE3jzZw0_KSdRDqr9YRrY4Y9XBrqdyGn6_xCA
-#file Customisator-1.96.0-mc26.3.jar 26.3 11342362 6a644c9eed39e1c745d6894700fd5a18d387b4d11e1a3a7ae6650de2798881d2 q9oH-d4-8k8rWhTGkc-DinVMKjII9zIIPs0nDH4Nv8WBwQ21VHZnwEplGJ79CmB-3-5d8IpRf2crdkMurgtOBw
+ru: 24 новые головы: панда, пчёлка, космонавтка, викинг, лягушонок…
+ru: 14 новых эмоций: лузер, дэб, вальс, вприсядку, гитара…
+ru: Эмоции теперь по страницам: вместе, жесты, чувства, танцы
+ru: 8 новых следов: огонь, молнии, звёзды, бабочки, грибы…
+ru: Таб: красный снова красный, строки можно сделать длиннее
+en: 24 new heads: panda, bee, astronaut, viking, frog…
+en: 14 new emotions: loser, dab, waltz, squat dance, guitar…
+en: Emotions now have pages: together, gestures, feelings, dances
+en: 8 new footprints: fire, lightning, stars, butterflies, mushrooms…
+en: Tab list: red is red again, rows can be longer
+#file Customisator-1.97.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 14124219 2b90b3ffb38389c1648cd9173172ba794e86b4d943a18c8190d44548fde0425e 3cZ_PtgWjiNnLRm-cli0awzQDt-6HZbvSCGdQV3aSagIIrMCrqy2T8j3gUx1MnDqdUT_Hvj_zWetTV0gYEazBQ
+#file Customisator-1.97.0-mc26.2.jar 26.2 14123377 7be9a141244e6e08907c702dbbfcc5122a9775a9b25a38b6be0df4031d5af18a -VcDUgdl52EGSitkzPajbY2PhWO0fcGWiCdNzYmPSqqQmKcOdMy9p5SZAQsEVqnNYaIeeJX0bscqxoXxjBffAQ
+#file Customisator-1.97.0-mc26.3.jar 26.3 14126601 d6f2ed6005b055c9186d31b1bc81c98257bad3d2277126fefcc7fbf555d306c0 nSDitil5fIYyCJ5AvpUfF8ij0eTKvK3JuVquTEz0YsPfIFcNvzQBNvFtI58dxyKiZM5BhNC6wjM3Fp1VP7fnAQ
