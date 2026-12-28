@@ -1,4 +1,4 @@
-1.99.5
+1.99.6
 https://github.com/warpscr1pt/Customisator/releases
 ru: Motion blur: картинка мягко смазывается в движении, сила на выбор. Меню, «Удобство», «Размытие»
 ru: Туман и свои небеса стали легче для видеокарты
@@ -8,6 +8,6 @@ en: Motion blur: the picture gets softly smeared when you move, with a strength 
 en: The fog and the own skies are lighter for the graphics card
 en: Your own fog: 12 ready colors or any other, and how thick it is. Menu "Sky", tab "Fog"
 en: Black and dark blue names in the player list can be read now, CAPS in songs stay caps
-#file Customisator-1.99.5-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18943385 9166227caafe81038a7194b1a40a88d26bd41966a03407172ec2980946fe3858 SqwY_5wQBzvuPTm5xKvWQqzr82ISjQU0MMWJhh_U5CCFl3D6N26RuaKcSDLCVYWfGyb6nlty9YMe9rW45HNJDA
-#file Customisator-1.99.5-mc26.2.jar 26.2 18942309 e77e96a617abaa4ec654d237a146a3952b5a83b6e60255a680f158ec4c4acc83 ijNyl6GWYpvpPLW_fRFbMVDnpqADIoKklyz_gQ3ToHAPbOqTpupXHsbCuQvU9EY1bJpmc132VRvr52hya_o0BA
-#file Customisator-1.99.5-mc26.3.jar 26.3 18945694 789babb93bb67722bfee10c9a811ee197e4c0da5d1195394498e4efb87e09055 mkh4jOH9kXwp9GRlGlJAH4bqoXfYK15MXkJP5aScoiTaufMqoT7ZLN0bPNauFdTqZNVAI8x-qV4W1oGuY9YFBw
+#file Customisator-1.99.6-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18943391 5454465a6c8fbfb111919e0802907612971467a7ceaa6df9ca81ef39764193a8 Fz1Ih9v59YtrKsnfWQY2F2189lYL2XFWvEXfQwUme9qmeBq9gm00POmCKDfdCxIra2BNGDfbpl68whO4T74XBw
+#file Customisator-1.99.6-mc26.2.jar 26.2 18942315 41b46bfc2cebdfa1ed068cf4de2599ddc48feb90f69507da951b132ea176bcf0 YEZbxi7hyOYVHin7OGo2fAr6gTyF3H4p7f6briLKoJk3diR1D2qiU7KhtvLiMq56HyxtQCk3ztux-bwUD02FAQ
+#file Customisator-1.99.6-mc26.3.jar 26.3 18945700 e12ff3c9251639e3bf760bb4b09aed8bb55edac59a4f70e29499d59afd8d10fa jty26v26Wg8OGd5O-u5t-2i2f8HPI1hZuZ5D9h0aj_aMvh02CuFY78yUd8mdx_iEftICtr-tR-xabwWckWQhAw
