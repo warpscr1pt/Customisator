@@ -1,15 +1,17 @@
-1.97.0
+1.98.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: 24 новые головы: панда, пчёлка, космонавтка, викинг, лягушонок…
-ru: 14 новых эмоций: лузер, дэб, вальс, вприсядку, гитара…
-ru: Эмоции теперь по страницам: вместе, жесты, чувства, танцы
-ru: 8 новых следов: огонь, молнии, звёзды, бабочки, грибы…
-ru: Таб: красный снова красный, строки можно сделать длиннее
-en: 24 new heads: panda, bee, astronaut, viking, frog…
-en: 14 new emotions: loser, dab, waltz, squat dance, guitar…
-en: Emotions now have pages: together, gestures, feelings, dances
-en: 8 new footprints: fire, lightning, stars, butterflies, mushrooms…
-en: Tab list: red is red again, rows can be longer
-#file Customisator-1.97.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 14124219 2b90b3ffb38389c1648cd9173172ba794e86b4d943a18c8190d44548fde0425e 3cZ_PtgWjiNnLRm-cli0awzQDt-6HZbvSCGdQV3aSagIIrMCrqy2T8j3gUx1MnDqdUT_Hvj_zWetTV0gYEazBQ
-#file Customisator-1.97.0-mc26.2.jar 26.2 14123377 7be9a141244e6e08907c702dbbfcc5122a9775a9b25a38b6be0df4031d5af18a -VcDUgdl52EGSitkzPajbY2PhWO0fcGWiCdNzYmPSqqQmKcOdMy9p5SZAQsEVqnNYaIeeJX0bscqxoXxjBffAQ
-#file Customisator-1.97.0-mc26.3.jar 26.3 14126601 d6f2ed6005b055c9186d31b1bc81c98257bad3d2277126fefcc7fbf555d306c0 nSDitil5fIYyCJ5AvpUfF8ij0eTKvK3JuVquTEz0YsPfIFcNvzQBNvFtI58dxyKiZM5BhNC6wjM3Fp1VP7fnAQ
+ru: Своё небо на любом сервере: закат, кровавая луна, сияние, звёзды, космос
+ru: 45 вещей и крыльев на спину, целая вкладка «Аниме»
+ru: 64 тёмные иконки у ника: пентаграмма, ворон, прицел, демон и другие
+ru: Новое главное меню, иконки могут быть в цвет темы
+ru: 12 тёмных следов: пауки, глаза, призраки, ритуал, и новая гроза
+ru: Вещь на спине примеряется мышкой, её можно сдвинуть и повернуть
+en: Your own sky on any server: sunset, blood moon, northern lights, stars, space
+en: 45 things and wings for your back, with a whole anime tab
+en: 64 dark icons for your nick: pentagram, raven, crosshair, demon and more
+en: New main menu, its icons can follow the theme color
+en: 12 dark footprints: spiders, eyes, ghosts, a ritual, and a new storm
+en: Try things on with the mouse, move and turn them on your back
+#file Customisator-1.98.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 17385823 73274b8e65fb984c6d27f6ddd844abcca5dcba3cead10fae03f1aa5af20d9db8 cvHZGg3dkWlwA8nLbL472MoEJIl_6WY27vdcpEqcK-04-zcuZgfdS8Mse8OEH__xLUQAaarOhCwgGeOYPebQDQ
+#file Customisator-1.98.0-mc26.2.jar 26.2 17384722 ec45f2f0ffd55a65cb292f07184c40daf8fe79eb988a25faa82bdf86b24efce7 UZ50_Hf0DMGoZO928ugtMl8VC0T1xH0XyI6beyWfrLsUBIgOJ5GRqiWvA9cLGuxmRBzXbszry8i-uT0rwvsOBw
+#file Customisator-1.98.0-mc26.3.jar 26.3 17388053 abdbb56caa13a629153689cd3e9748bc0867c2ada913e82fe958194bf53cf024 ck81UqH0JO-qTvDIFT-vW2dypddLytnplIYr1p7TVWISns4BMaqoBo9S7B_G9H5z02_qyy0VSR9rvl65ALDGAw
