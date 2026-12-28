@@ -1,13 +1,15 @@
-1.99.0
+1.99.2
 https://github.com/warpscr1pt/Customisator/releases
-ru: Шесть новых небес: сакура, фонарики, замок вампира, галактика, затмение, неон
-ru: Автоспринт: мод сам держит клавишу бега
-ru: Исправлено: в мини-играх рука больше не меняется сама
-ru: Кнопка «Сервер мода» в окне Discord: новости, помощь и идеи
-en: Six new skies: sakura, lanterns, vampire castle, galaxy, eclipse, neon
-en: Auto sprint: the mod holds the sprint key for you
-en: Fixed: the hand no longer switches by itself in minigames
-en: A button to the Discord server of the mod: news, help and ideas
-#file Customisator-1.99.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18890642 f46d5395b248455d9e059b3ea7e1d8e775b772d32be4361c5df1fcd72192a0f5 PggJfFpwl2U4TFjxCy9wS_GHuNyNdxIqJVCdFFNXCde0_Oye9TKddUDTUJmGPQCBBg3T1hCg9k60GVFETQaqBw
-#file Customisator-1.99.0-mc26.2.jar 26.2 18889540 f0119e05785aecd6670c7bffe24c9cca979dd393b40d8dcb2a8219e8904ad81a 0SrTuDQonIL5lVgJksh_6j4SqEn7qw9LNgoCt6_Z3AJWywU8QUsbaXYiP7mIRj8C5EplExpwOItZUdQZhNkUCg
-#file Customisator-1.99.0-mc26.3.jar 26.3 18892874 21ab4879ddabb67efbd4676bd8664bad51e864cbcf8e81910cd6674b17fa44b5 HDuyMvjoOi29R4G_1jyKlRJICuCW6Fd4_VWb7VlTa4lZdgTGwnkdGZbIx8HgkgBsH3AJfZWzstuojsfdB8dTBg
+ru: Исправлено: друзья видят твои следы, лицо и рюкзак правильно и через пару секунд
+ru: Чтобы всё работало, обновиться нужно и тебе, и другу
+ru: На клавишу можно повесить фразу в чат: впиши её без /
+ru: Цвета ников в табе как на сервере, у друзей больше нет звёздочки
+ru: Шесть новых небес и автоспринт
+en: Fixed: friends see your footprints, face and backpack right, and within seconds
+en: For that both you and your friend need this version
+en: A key can say a phrase in the chat: write it without /
+en: Colors in the player list as on the server, no star at friends any more
+en: Six new skies and auto sprint
+#file Customisator-1.99.2-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18900837 8e1b3d608b0a7adff4b26f3d2b38c94d50e10d0d7836bf2a006c235312d2056c 9_G_FkdkMH4YNe9jz49lIMp9wCCm6RA-qzu_OAeehW38Mp2Vg7q0a2Q9zZMp8MOlAvydA9CIkifC8s9khe0lBg
+#file Customisator-1.99.2-mc26.2.jar 26.2 18899733 4445407bc2852a64dd9c1abb17b6462a249083753c5ab81cb47d9738a1566856 FGuDh0Fx1Rn2sOTPZnggrrjV99_hNaL-2stbfkaIWwK1S8lzU2SGHCvHCg8eTfKFT90ZyMj2xYKrBwcgbVSdBg
+#file Customisator-1.99.2-mc26.3.jar 26.3 18903057 6f377c3040b7e9b1feaf3cb3443ad19d57621736e891ecff43b7b143e52e5a4a Sf7MEGtl45SwuKia77w1IV_Orbf2dDN_Knt1nuO-TyTzSBkj80y_GgHc62jgitNYQiiiOtha1egfgrBzMQpLAQ
