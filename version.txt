@@ -1,15 +1,15 @@
-1.99.3
+1.99.4
 https://github.com/warpscr1pt/Customisator/releases
-ru: Песня в табе доходит до друзей за несколько секунд, а не за полминуты
-ru: Островок видит музыку и там, где её не видит Windows: с сайтов и из плееров
-ru: Чёрные и тёмные ники в табе ровно как на сервере
+ru: Свой туман: 12 готовых цветов или любой свой, и густота. Меню «Небо», вкладка «Туман»
+ru: Чёрные и тёмно-синие ники в табе теперь читаются: вокруг букв светлая обводка
+ru: Песня в табе доходит до друзей за несколько секунд, и КАПС остаётся капсом
+ru: Островок видит музыку с сайтов и из плееров
 ru: Друзья видят твои следы, лицо и рюкзак правильно
-ru: На клавишу можно повесить фразу в чат: впиши её без /
-en: The song in the player list reaches your friends within seconds
-en: The island sees music Windows does not know of: from sites and players
-en: Black and dark names in the player list are just as on the server
+en: Your own fog: 12 ready colors or any other, and how thick it is. Menu "Sky", tab "Fog"
+en: Black and dark blue names in the player list can be read now: with a light edge
+en: The song in the player list reaches your friends within seconds, and CAPS stay caps
+en: The island sees music from sites and players
 en: Friends see your footprints, face and backpack right
-en: A key can say a phrase in the chat: write it without /
-#file Customisator-1.99.3-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18906760 c9c2a506f8a552cdd6033b0aa774fbaa5a42ccb639b744b84a0d0fa0c2d339b2 efduen89UOklpDpq3-QxgM3e2-O0ZpW3kQCzAKvyKBRE-6A-zJXdzJsZDI8pzGu43ojWfE_S1Gvemq-_9y_-CA
-#file Customisator-1.99.3-mc26.2.jar 26.2 18905657 ee6fba088f37b54b4334c9103c17714f87639caef432f9dd7fcfb33d58c874aa DlJdliwcXv6NBdIbexPTz5Qy6IU4jl22p8Jb26M5SkHlqDxMk7k8NZ98xaBaFC6_Ue58c-hpafGkE13J61LeBg
-#file Customisator-1.99.3-mc26.3.jar 26.3 18908951 e4344da5ddb23e315311c6288b27b981295d2a4eda9a4f25f1c984017625c445 8Roe8iX0T9t8360q5yXGW9IJnGoEQMbc8zYWbBbdtxUSSex2b1YyMIXpO0c46G9pint7GCmQ_y25xnVv1AskDw
+#file Customisator-1.99.4-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18921913 fe1e3799faa3bcc48138a47f9da28e4ec3b64c5d1e27abfb8d310e0e86624452 L9LKymAQk1ogP8rEzXLGbaRncnkyL8SS9YZ1hd9YhyM3X1ZqOFeGQqjgnYoXPP1TuuQMADTALLdDfNGpvKJZBA
+#file Customisator-1.99.4-mc26.2.jar 26.2 18920809 33d95bbd89c338a8f0cbae6fa28b9c41b2c57324d1b90a80d9a6b71a17c4b18a YS9IFzozyoMuibxVqzpUmAWcJusUASZcfHze2YafsZedm1rwNMiWVO_lNbf2PB5kMVGdlZ53HC1TaoRqXRRHAA
+#file Customisator-1.99.4-mc26.3.jar 26.3 18924108 e8063e336f4eeb8f18fbab8079df1ada5dbd7b2a49579041303b8a0c1eef0f39 fxEqVat-8CtXszfvLOmb2-bqHKwCOJP0NOxoh2c_t6lwuyk6usJEYAdGNwuKBHUjWTzCrYqlu-D3MNDt9ILwCg
