@@ -1,15 +1,13 @@
-1.99.4
+1.99.5
 https://github.com/warpscr1pt/Customisator/releases
+ru: Motion blur: картинка мягко смазывается в движении, сила на выбор. Меню, «Удобство», «Размытие»
+ru: Туман и свои небеса стали легче для видеокарты
 ru: Свой туман: 12 готовых цветов или любой свой, и густота. Меню «Небо», вкладка «Туман»
-ru: Чёрные и тёмно-синие ники в табе теперь читаются: вокруг букв светлая обводка
-ru: Песня в табе доходит до друзей за несколько секунд, и КАПС остаётся капсом
-ru: Островок видит музыку с сайтов и из плееров
-ru: Друзья видят твои следы, лицо и рюкзак правильно
+ru: Чёрные и тёмно-синие ники в табе теперь читаются, КАПС в песнях остаётся капсом
+en: Motion blur: the picture gets softly smeared when you move, with a strength of your choice
+en: The fog and the own skies are lighter for the graphics card
 en: Your own fog: 12 ready colors or any other, and how thick it is. Menu "Sky", tab "Fog"
-en: Black and dark blue names in the player list can be read now: with a light edge
-en: The song in the player list reaches your friends within seconds, and CAPS stay caps
-en: The island sees music from sites and players
-en: Friends see your footprints, face and backpack right
-#file Customisator-1.99.4-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18921913 fe1e3799faa3bcc48138a47f9da28e4ec3b64c5d1e27abfb8d310e0e86624452 L9LKymAQk1ogP8rEzXLGbaRncnkyL8SS9YZ1hd9YhyM3X1ZqOFeGQqjgnYoXPP1TuuQMADTALLdDfNGpvKJZBA
-#file Customisator-1.99.4-mc26.2.jar 26.2 18920809 33d95bbd89c338a8f0cbae6fa28b9c41b2c57324d1b90a80d9a6b71a17c4b18a YS9IFzozyoMuibxVqzpUmAWcJusUASZcfHze2YafsZedm1rwNMiWVO_lNbf2PB5kMVGdlZ53HC1TaoRqXRRHAA
-#file Customisator-1.99.4-mc26.3.jar 26.3 18924108 e8063e336f4eeb8f18fbab8079df1ada5dbd7b2a49579041303b8a0c1eef0f39 fxEqVat-8CtXszfvLOmb2-bqHKwCOJP0NOxoh2c_t6lwuyk6usJEYAdGNwuKBHUjWTzCrYqlu-D3MNDt9ILwCg
+en: Black and dark blue names in the player list can be read now, CAPS in songs stay caps
+#file Customisator-1.99.5-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18943385 9166227caafe81038a7194b1a40a88d26bd41966a03407172ec2980946fe3858 SqwY_5wQBzvuPTm5xKvWQqzr82ISjQU0MMWJhh_U5CCFl3D6N26RuaKcSDLCVYWfGyb6nlty9YMe9rW45HNJDA
+#file Customisator-1.99.5-mc26.2.jar 26.2 18942309 e77e96a617abaa4ec654d237a146a3952b5a83b6e60255a680f158ec4c4acc83 ijNyl6GWYpvpPLW_fRFbMVDnpqADIoKklyz_gQ3ToHAPbOqTpupXHsbCuQvU9EY1bJpmc132VRvr52hya_o0BA
+#file Customisator-1.99.5-mc26.3.jar 26.3 18945694 789babb93bb67722bfee10c9a811ee197e4c0da5d1195394498e4efb87e09055 mkh4jOH9kXwp9GRlGlJAH4bqoXfYK15MXkJP5aScoiTaufMqoT7ZLN0bPNauFdTqZNVAI8x-qV4W1oGuY9YFBw
