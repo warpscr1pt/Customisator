@@ -1,17 +1,17 @@
-1.99.8
+1.99.9
 https://github.com/warpscr1pt/Customisator/releases
-ru: Колесо эмоций можно повесить на любую клавишу или боковую кнопку мыши. Меню, «Эмоции», кнопка под сценой
-ru: Два клика ЛКМ по сообщению в чате копируют его целиком
-ru: В названиях песен видны решётки, любые знаки и буквы других языков. Другу тоже нужна 1.99.8
-ru: Меню «Сундук» можно сделать прозрачным: кнопка «Прозрачность» внизу. Пустых слотов больше нет
-ru: Песня под ником больше не наезжает на сам ник, как ни смотри
-ru: Мод стал заметно легче в толпе игроков с модом и в большом табе
-en: The emote wheel can be put on any key or side button of the mouse. Menu, Emotions, the button under the stage
-en: A double click on a chat message copies the whole message
-en: Songs keep hashtags, signs and letters of other languages. Your friend needs 1.99.8 too
-en: The chest menu can be made see-through: the button is at the bottom. No more empty slots
-en: The song under the name no longer covers the name, wherever you look from
-en: The mod is much lighter in a crowd of players with the mod and in a big player list
-#file Customisator-1.99.8-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19832656 73e2ebb729a816c5038f9e8066580b6e5583f1a1cea3c3f9364ac7d54c9ade77 _KDZ94HrXY6CMgX90SSXkfElTmnHE0Z_QZtWQfDZtIXlGFGyg_1BDSkXygPOiK8iDnI2ZIk3HjilK39dZWr6Bg
-#file Customisator-1.99.8-mc26.2.jar 26.2 19831577 07470671cebc6fbbd8f4be3834428eba81b652067152aea0aa529df9b32b8f00 aFpxwwrCR0zndUUiqU6-yQ3-5vzRNuJiOSG3lE3guF-hiNLMuq1Agm3JBvfNOTMKj-zA7vnPWpdQvWWVAqUNBA
-#file Customisator-1.99.8-mc26.3.jar 26.3 19834995 62d059f41db5601ce1f5b25400094e202096c9927fa0f91188375315594659bd osp7V1_BzgwHyAiv130vjsdVYukHywtrVS9raY7Z5yLaq-Lm6kLxG6iAHA6MVmNXt3p0O4nrDpgPLSDB9shBBQ
+ru: Длинный чат: помнит 100 000 строк вместо 100. Кнопка: меню, «Чат», «Стиль», «Длинный чат»
+ru: Чат не стирается, если выйти и снова зайти на тот же сервер
+ru: Полоску справа от чата можно тянуть мышкой, рядом видно номер строки
+ru: Из 1.99.8: своя клавиша для колеса эмоций и копия сообщения двумя кликами
+ru: Из 1.99.8: любые знаки в названиях песен и прозрачное меню «Сундук»
+ru: Из 1.99.8: мод стал заметно легче в толпе и в большом табе
+en: Long chat: it remembers 100 000 lines instead of 100. The button is in the menu, Chat, Style
+en: The chat stays when you leave a server and join the same one again
+en: The bar on the right of the chat can be dragged, the number of the line is next to it
+en: From 1.99.8: your own key for the emote wheel, a double click copies a chat message
+en: From 1.99.8: any signs in song names and a see-through chest menu
+en: From 1.99.8: the mod is much lighter in a crowd and in a big player list
+#file Customisator-1.99.9-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19843264 8772b011721e90b8942890cd800e804c0f8c8198bf99b13a1797987b84962183 8td-9JGaNwWTxtSnM7tmyD6gBu2ft-OQeB6US_ixWVDC3B0_qg1Lzek6Bazaei55ukCLKYl69MATc4k4udv7Bw
+#file Customisator-1.99.9-mc26.2.jar 26.2 19842185 72fad46f25b32e584232a7dcfcd27d1c47dfbe9753b03106fc0a77337073c821 G1jfop5KQblJTAxH0wgAzdG4W7dbgRcF7ebXOrPRBEjU3GGV-iVZEEeZJiAhs7sV553RTbQ9l9Q70rhrz-yVCQ
+#file Customisator-1.99.9-mc26.3.jar 26.3 19845607 3ab71e1f0ead2bb46366803fcd018e82d27c499feb5fb93480bbd91965496904 XShyU2oAKhtKI2W0PFVRkEC71nq-uN87DsRiPh4Z2G3wf7Cbm3yObFiGZyYmt5ts3vFIp_OHg-SQQKcpF43VBg
