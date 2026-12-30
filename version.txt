@@ -1,17 +1,15 @@
-1.99.9
+2.0.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Длинный чат: помнит 100 000 строк вместо 100. Кнопка: меню, «Чат», «Стиль», «Длинный чат»
-ru: Чат не стирается, если выйти и снова зайти на тот же сервер
-ru: Полоску справа от чата можно тянуть мышкой, рядом видно номер строки
-ru: Из 1.99.8: своя клавиша для колеса эмоций и копия сообщения двумя кликами
-ru: Из 1.99.8: любые знаки в названиях песен и прозрачное меню «Сундук»
-ru: Из 1.99.8: мод стал заметно легче в толпе и в большом табе
-en: Long chat: it remembers 100 000 lines instead of 100. The button is in the menu, Chat, Style
-en: The chat stays when you leave a server and join the same one again
-en: The bar on the right of the chat can be dragged, the number of the line is next to it
-en: From 1.99.8: your own key for the emote wheel, a double click copies a chat message
-en: From 1.99.8: any signs in song names and a see-through chest menu
-en: From 1.99.8: the mod is much lighter in a crowd and in a big player list
-#file Customisator-1.99.9-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19843264 8772b011721e90b8942890cd800e804c0f8c8198bf99b13a1797987b84962183 8td-9JGaNwWTxtSnM7tmyD6gBu2ft-OQeB6US_ixWVDC3B0_qg1Lzek6Bazaei55ukCLKYl69MATc4k4udv7Bw
-#file Customisator-1.99.9-mc26.2.jar 26.2 19842185 72fad46f25b32e584232a7dcfcd27d1c47dfbe9753b03106fc0a77337073c821 G1jfop5KQblJTAxH0wgAzdG4W7dbgRcF7ebXOrPRBEjU3GGV-iVZEEeZJiAhs7sV553RTbQ9l9Q70rhrz-yVCQ
-#file Customisator-1.99.9-mc26.3.jar 26.3 19845607 3ab71e1f0ead2bb46366803fcd018e82d27c499feb5fb93480bbd91965496904 XShyU2oAKhtKI2W0PFVRkEC71nq-uN87DsRiPh4Z2G3wf7Cbm3yObFiGZyYmt5ts3vFIp_OHg-SQQKcpF43VBg
+ru: Новый год в игре: в полночь отсчёт, поздравление и салют в небе. Обновись до 00:00
+ru: Камень, ножницы, бумага с другом: колесо эмоций, «Вместе», «Цуефа»
+ru: Мод больше ничего не шлёт серверу на бегу: меньше поводов у античита
+ru: Зум поворачивает камеру ровно, как обычная мышь
+ru: Новая лицензия: играть и показывать можно, перезаливать мод нельзя
+en: New Year in the game: a countdown at midnight, a greeting and fireworks in the sky
+en: Rock, paper, scissors with a friend: the emote wheel, Together, Rock Paper
+en: The mod sends nothing to the server while you run: fewer reasons for anti-cheats
+en: The zoom turns the view in even steps, like a usual mouse
+en: New license: play it and show it, but do not upload it again
+#file Customisator-2.0.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19882520 8cc23a16c0a295d40ceee30d18f29dcfb97546b72380d41e065e6f34be1d1e8b Gaeb33AM33nlQq8n6X90s4VCAvRHkwWgNBwWpKKCmJlb4Gl1OHWrYVF9JsLI739pf6g_hafpXorS1UFx05YFCw
+#file Customisator-2.0.0-mc26.2.jar 26.2 19881423 d929eee1871df3246af8af15f5565c860a5a62969dce33da29b897245cb404eb whSbOKFTefTJyQT8eYSDj5s-HWlHNS8A3LdrtbGjp9qgx8QciSudFI9ZjispP57V1H4obHT03Rr3f0kV1xWsBg
+#file Customisator-2.0.0-mc26.3.jar 26.3 19884886 d834b3ba65ebeaf6886c97744db04edb03dfab8ec3503cfb3e2d208699d32b4a 7OzcXt21bhJ37s7SxdPyQEEE5mepHOzZsrPu3qgCqCIUHeUkcPr0Aj545Lhrvi7ySTEP5_q2zo1mW_9ABFezCw
