@@ -1,13 +1,17 @@
-1.99.6
+1.99.7
 https://github.com/warpscr1pt/Customisator/releases
-ru: Motion blur: картинка мягко смазывается в движении, сила на выбор. Меню, «Удобство», «Размытие»
-ru: Туман и свои небеса стали легче для видеокарты
-ru: Свой туман: 12 готовых цветов или любой свой, и густота. Меню «Небо», вкладка «Туман»
-ru: Чёрные и тёмно-синие ники в табе теперь читаются, КАПС в песнях остаётся капсом
-en: Motion blur: the picture gets softly smeared when you move, with a strength of your choice
-en: The fog and the own skies are lighter for the graphics card
-en: Your own fog: 12 ready colors or any other, and how thick it is. Menu "Sky", tab "Fog"
-en: Black and dark blue names in the player list can be read now, CAPS in songs stay caps
-#file Customisator-1.99.6-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 18943391 5454465a6c8fbfb111919e0802907612971467a7ceaa6df9ca81ef39764193a8 Fz1Ih9v59YtrKsnfWQY2F2189lYL2XFWvEXfQwUme9qmeBq9gm00POmCKDfdCxIra2BNGDfbpl68whO4T74XBw
-#file Customisator-1.99.6-mc26.2.jar 26.2 18942315 41b46bfc2cebdfa1ed068cf4de2599ddc48feb90f69507da951b132ea176bcf0 YEZbxi7hyOYVHin7OGo2fAr6gTyF3H4p7f6briLKoJk3diR1D2qiU7KhtvLiMq56HyxtQCk3ztux-bwUD02FAQ
-#file Customisator-1.99.6-mc26.3.jar 26.3 18945700 e12ff3c9251639e3bf760bb4b09aed8bb55edac59a4f70e29499d59afd8d10fa jty26v26Wg8OGd5O-u5t-2i2f8HPI1hZuZ5D9h0aj_aMvh02CuFY78yUd8mdx_iEftICtr-tR-xabwWckWQhAw
+ru: Новое меню, и сразу в трёх видах: список, сундук и коллаж из живых картинок. Кнопка «Вид меню» внизу
+ru: 48 вещей на голову: новогодняя шапка, рога, короны, ушки, самурай. Видят все с модом. Меню, «Твоя голова и плащ»
+ru: На спину 11 новых мечей и другого оружия, сундук, паучьи лапы, тень и чёрный дракон. Старые вещи перелеплены подробнее
+ru: Голову, следы и вещи другие видят вдвое быстрее, а кого встретил с модом, того таб помнит и потом
+ru: Motion blur с мягкой силой: 5, 12 и 30%. Меню, «Удобство», «Размытие»
+ru: Песня под ником, ники, которые читаются вдалеке (не сквозь стены), и SoundCloud теперь находится сам
+en: A new menu in three layouts: a list, a chest and a collage of live pictures. The button is at the bottom
+en: 48 things for the head: a Santa hat, antlers, crowns, ears, a samurai helmet. Everyone with the mod sees them
+en: 11 new blades for the back, a treasure chest, spider legs, a shade and a black dragon. The old things have more detail now
+en: Others see your head, footprints and things twice as fast, and the player list remembers whom you met with the mod
+en: Motion blur with soft strengths: 5, 12 and 30%
+en: The song under the name, names that can be read far away (not through walls), and SoundCloud is found
+#file Customisator-1.99.7-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19730840 641b1d6e19d00c22baaadf3ceb0ba9ec95c8233384cd416356651e6f35b8fa38 Syypa_XAQs2HdC87QTixHcEhc-DWdG8DzcTsTRQ5i9j-Jhmr7HmJhUaGmfU8GrQ1g6s0ueKFvv9bQmeckcxCCQ
+#file Customisator-1.99.7-mc26.2.jar 26.2 19729745 c22c4218a331318f248a6790683a499d87e2509828737e7a8f7b3822e7be4037 Tnx4yi2XUrZJEr3aAF7m6AAcg8N7VKged7z-b4mUM6MOaVLtXIPtCLtYx4B1e5BLv1-zsN9oP9t59TPz6S_aBA
+#file Customisator-1.99.7-mc26.3.jar 26.3 19733154 22efa2eedc615bc6f4c211f6da4cbd6934506f3166d834db630e11b187a697ba vd-vbAOtuOknldR4E7FPank6TB95WhqJPoezmKEMbLIN_HUyadr39YhJU1gAJmMRPo9hzs4gtC1hH5HMvbMgBQ
