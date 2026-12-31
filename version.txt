@@ -1,15 +1,11 @@
-2.0.1
+2.0.2
 https://github.com/warpscr1pt/Customisator/releases
-ru: Эмоции доходят почти сразу, даже с плохим интернетом
-ru: Таб видит, у кого есть мод, по всему серверу
-ru: Эмоция «Гитара»: гитара в руках и мелодия
-ru: Картинка у ника и песня видны друзьям быстрее
-ru: Красивая карточка, когда выходит обновление
-en: Emotes arrive almost at once, even on a bad connection
-en: The tab shows who has the mod on the whole server
-en: The Guitar emote: a guitar in your hands and a tune
-en: Friends see your picture and your song sooner
-en: A pretty card when an update is out
-#file Customisator-2.0.1-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 20074321 4b7e92c4788fcfd9a1aa87c9ac594aa7b68506bd14c717a5f3a052e9482c39b8 CKQ-2MN5ObnbVRCiz6yGLIPXLZ5UUKtyg2gRDxXRZCWKY6gYRYoeQgJPcs7W6UaaUGGY5Lap49BBxnqEzy-nBA
-#file Customisator-2.0.1-mc26.2.jar 26.2 20073230 12275021b7cd024b24e3e5f3728a3ec934e618cc15499b1d444f63d14aedd2dc bNfzUUBZdqzVmHAmsvVfqJM4LpUljzmBaZGVPwudlqNKyxVJ35cv6O8odBE-S0JyUIIOMNodb7rHhXtWmD_4DA
-#file Customisator-2.0.1-mc26.3.jar 26.3 20076672 6a26ff8144283b15410a7692b4517b2eeeaf67a3aedd68f0d4f73b5cfb0aad4a i9Brjy-_E3JCDxXTc7Uv6TfsVMmpbgbby4Agiq9OxrUfus9I6lshIUi2scVdwkioT18MpDzRwKlJ3KCdFmQrBw
+ru: Вкладка «Цуефа»: играй в камень, ножницы, бумагу
+ru: Топ победителей: кто выигрывает чаще всех
+ru: Новая аватарка мода и кнопка в Discord в Mod Menu
+en: A Rock Paper Scissors page in the menu
+en: Top winners: see who wins the most
+en: New mod icon, and a button to our Discord in Mod Menu
+#file Customisator-2.0.2-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 20120758 10ef7e4e9eaf1f73eff7b9d6f4b3d7086d3d2a536b8814f9cd3a0f8bacafc846 ChHhZAeWXddQHlWp3StzSaZ0MGdDcmyA2X0F25rTvvRjln31-wKcEuTmdE0smylOkwcO-VRYUoECeS-sw4i1AQ
+#file Customisator-2.0.2-mc26.2.jar 26.2 20119665 b5f10ae86764fe56c2e92c4df39bec92a44523ce4506673db69fd48948253026 hHFpzF66Hiau9i2jLv3KS5aLCel0rV0rGqWrKBGqKKO8W9pswuEPVU62dtbnfBhXo-qxzlECuGxw5Kg8VYYBBg
+#file Customisator-2.0.2-mc26.3.jar 26.3 20123105 7b7358d1ad150f5b07e8eaa9da165cdce355f2dd7afe927f400481a28e831e94 T2hXJYtkF5TFE99Hcm23vHweEprwpVDvIzkvs5nBW1VVWlins-TVqHNgrDB0tEBQSR_4B5CCfoSAA7PnDzlfAQ
