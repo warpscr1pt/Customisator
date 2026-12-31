@@ -1,15 +1,15 @@
-2.0.0
+2.0.1
 https://github.com/warpscr1pt/Customisator/releases
-ru: Новый год в игре: в полночь отсчёт, поздравление и салют в небе. Обновись до 00:00
-ru: Камень, ножницы, бумага с другом: колесо эмоций, «Вместе», «Цуефа»
-ru: Мод больше ничего не шлёт серверу на бегу: меньше поводов у античита
-ru: Зум поворачивает камеру ровно, как обычная мышь
-ru: Новая лицензия: играть и показывать можно, перезаливать мод нельзя
-en: New Year in the game: a countdown at midnight, a greeting and fireworks in the sky
-en: Rock, paper, scissors with a friend: the emote wheel, Together, Rock Paper
-en: The mod sends nothing to the server while you run: fewer reasons for anti-cheats
-en: The zoom turns the view in even steps, like a usual mouse
-en: New license: play it and show it, but do not upload it again
-#file Customisator-2.0.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 19882520 8cc23a16c0a295d40ceee30d18f29dcfb97546b72380d41e065e6f34be1d1e8b Gaeb33AM33nlQq8n6X90s4VCAvRHkwWgNBwWpKKCmJlb4Gl1OHWrYVF9JsLI739pf6g_hafpXorS1UFx05YFCw
-#file Customisator-2.0.0-mc26.2.jar 26.2 19881423 d929eee1871df3246af8af15f5565c860a5a62969dce33da29b897245cb404eb whSbOKFTefTJyQT8eYSDj5s-HWlHNS8A3LdrtbGjp9qgx8QciSudFI9ZjispP57V1H4obHT03Rr3f0kV1xWsBg
-#file Customisator-2.0.0-mc26.3.jar 26.3 19884886 d834b3ba65ebeaf6886c97744db04edb03dfab8ec3503cfb3e2d208699d32b4a 7OzcXt21bhJ37s7SxdPyQEEE5mepHOzZsrPu3qgCqCIUHeUkcPr0Aj545Lhrvi7ySTEP5_q2zo1mW_9ABFezCw
+ru: Эмоции доходят почти сразу, даже с плохим интернетом
+ru: Таб видит, у кого есть мод, по всему серверу
+ru: Эмоция «Гитара»: гитара в руках и мелодия
+ru: Картинка у ника и песня видны друзьям быстрее
+ru: Красивая карточка, когда выходит обновление
+en: Emotes arrive almost at once, even on a bad connection
+en: The tab shows who has the mod on the whole server
+en: The Guitar emote: a guitar in your hands and a tune
+en: Friends see your picture and your song sooner
+en: A pretty card when an update is out
+#file Customisator-2.0.1-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 20074321 4b7e92c4788fcfd9a1aa87c9ac594aa7b68506bd14c717a5f3a052e9482c39b8 CKQ-2MN5ObnbVRCiz6yGLIPXLZ5UUKtyg2gRDxXRZCWKY6gYRYoeQgJPcs7W6UaaUGGY5Lap49BBxnqEzy-nBA
+#file Customisator-2.0.1-mc26.2.jar 26.2 20073230 12275021b7cd024b24e3e5f3728a3ec934e618cc15499b1d444f63d14aedd2dc bNfzUUBZdqzVmHAmsvVfqJM4LpUljzmBaZGVPwudlqNKyxVJ35cv6O8odBE-S0JyUIIOMNodb7rHhXtWmD_4DA
+#file Customisator-2.0.1-mc26.3.jar 26.3 20076672 6a26ff8144283b15410a7692b4517b2eeeaf67a3aedd68f0d4f73b5cfb0aad4a i9Brjy-_E3JCDxXTc7Uv6TfsVMmpbgbby4Agiq9OxrUfus9I6lshIUi2scVdwkioT18MpDzRwKlJ3KCdFmQrBw
