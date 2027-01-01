@@ -1,11 +1,11 @@
-2.3.0
+2.4.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Консоль сохраняется: вкладки по дням и заходам
-ru: Видно, с какого по какое время ты был онлайн
-ru: Поиск по нику сразу за все дни
-ru: Все 25 аур чуть светятся на бегу
-en: The console is saved, with tabs by day and visit
-en: All 25 auras glow softly while you run
-#file Customisator-2.3.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27652411 14cce5bdb79287e2bd24fc8cf4e16abcc572a662941018aad1f1c62bf1566e05 sVJNqM4OOcYWq_exl4PO1KHp76qvINJzsIWvRRGXuwH9ROywfcqrB97WIt69haoq_llCEWFnNq_ig-aAPqlbDA
-#file Customisator-2.3.0-mc26.2.jar 26.2 27651313 a8d4d29cc1a5fa1d295f3d5c3171e51797fe8348e8b7887a1551e7abbc598f76 s15DczRiE0TUQrfyj1CWARc91lA_zy8keabOm2dwIGJHoUDFvlREovc9mRMjrAnvIGHT154Dy9jKWy00bWK9Ag
-#file Customisator-2.3.0-mc26.3.jar 26.3 27654779 292c82dd68d6bf73c3fe8fcd0f4edb6aa41643112a56008bfb276c5be13b74c5 LNFs6ekXfQ-BdXlIea-r-z20qKaLYtuFs8dDrOoHJ2q87gRmDo1QoWqNkNe5AikkkZ0JeDHPHFug3Uo1ZSj_Dw
+ru: 16 новых эмоций для двоих: мечи, дуэль, снежки
+ru: Селфи с другом: три фото падают в screenshots
+ru: Танец вдвоём под свой фонк на светящемся полу
+ru: Новым эмоциям нужна версия 2.4.0 у вас обоих
+en: 16 new emotes for two: swords, duel, selfie, dance
+en: Both players need 2.4.0 for the new ones
+#file Customisator-2.4.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27943877 7d2ba933b60261ce4e75d66286974fe2f3523019e19c14b09ccecb595b3ff58b L3faRvSjQHNveaL8tl0PETAau60XA5967Rw52aU6DJjm7E9fLbHP-DI5V33M5G04rkLi1oJlZ3isXbvyJcUHCw
+#file Customisator-2.4.0-mc26.2.jar 26.2 27942484 8f7378787e7cc6cab03616ccf38c1efd2f91d636860535fb45700282a475a876 IloPMxTQuNl2fyEY0dHnkPOwfR37AM6paKKCu8M38EI9oJtnvG4ygaYkWBLnUjRWMQEKo8A8feAyhhIUjIL3Cg
+#file Customisator-2.4.0-mc26.3.jar 26.3 27945978 f65f60f8135ad06f38fdaeafcbbeda1eb0a48a1a6566997d245d760df56d7933 JbbI72npOhZoDxO7Sud6Y5WlghpyMy3R4wi9TK_HyfsnB2QzSi8YLgQS2uGZMHPVlvSeXWclvRj4H3XYNhs4DQ
