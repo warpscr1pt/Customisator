@@ -1,11 +1,11 @@
-2.2.0
+2.3.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Дракон стал настоящим: чешуя, рога, лапы, рычит
-ru: 10 мрачных аур: демон, жнец, кошмар, чёрный дракон
-ru: Консоль помнит сообщения после выхода из игры
-ru: Два щелчка по сообщению в консоли копируют его
-en: A real 3D dragon with scales, horns and claws
-en: 10 dark auras: demon, reaper, nightmare, black dragon
-#file Customisator-2.2.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27573453 e05af6091189d9ec4d659e215958310ee77ad4f9bbdfbcf08f6cb7bf457eec9a 4wNMwSeYCgNLcph8NIrz-Qhi-7DaOvKdGLhlzi3X4AnxpfpcZ5VC7uREwhqdsaN0WP9CK33W-k0RCtl8FnGCBA
-#file Customisator-2.2.0-mc26.2.jar 26.2 27572358 88bba3de8d1b81637e7f21aa6a01138929f3332428507f53bd5440313f33e393 YobVAFRsDodSO13GINSYet1DBfQtb5GGYLqQE2MfRAXKp64qangGhIuMf_fS8RvmwalM0Fq7Dibz5OZbbKHpBQ
-#file Customisator-2.2.0-mc26.3.jar 26.3 27575822 c33a28472b1e02d0b0be32ddc59bbf4c79bdf2d73d137a4dcc7a676ec07e3cd7 jEAg65OBk9trCzNpN_gFSKdJFc8tXssDHdVUvZR0zzryalr8oZtVrfWAPDxH3D3K8fBQUWiLXhbZNuku0XbwCQ
+ru: Консоль сохраняется: вкладки по дням и заходам
+ru: Видно, с какого по какое время ты был онлайн
+ru: Поиск по нику сразу за все дни
+ru: Все 25 аур чуть светятся на бегу
+en: The console is saved, with tabs by day and visit
+en: All 25 auras glow softly while you run
+#file Customisator-2.3.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27652411 14cce5bdb79287e2bd24fc8cf4e16abcc572a662941018aad1f1c62bf1566e05 sVJNqM4OOcYWq_exl4PO1KHp76qvINJzsIWvRRGXuwH9ROywfcqrB97WIt69haoq_llCEWFnNq_ig-aAPqlbDA
+#file Customisator-2.3.0-mc26.2.jar 26.2 27651313 a8d4d29cc1a5fa1d295f3d5c3171e51797fe8348e8b7887a1551e7abbc598f76 s15DczRiE0TUQrfyj1CWARc91lA_zy8keabOm2dwIGJHoUDFvlREovc9mRMjrAnvIGHT154Dy9jKWy00bWK9Ag
+#file Customisator-2.3.0-mc26.3.jar 26.3 27654779 292c82dd68d6bf73c3fe8fcd0f4edb6aa41643112a56008bfb276c5be13b74c5 LNFs6ekXfQ-BdXlIea-r-z20qKaLYtuFs8dDrOoHJ2q87gRmDo1QoWqNkNe5AikkkZ0JeDHPHFug3Uo1ZSj_Dw
