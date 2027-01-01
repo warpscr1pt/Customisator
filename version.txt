@@ -1,13 +1,11 @@
-2.1.0
+2.2.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: 15 аур: пламя, молнии, дракон. На бегу гаснут
-ru: Плеер для ВК, Яндекс Музыки, Spotify и других
-ru: 40 вещей на спине и 38 шапок стали подробнее
-ru: Крылья в три слоя перьев, у косы моргает глаз
-en: 15 auras: flame, lightning, dragon. They fade as you run
-en: A player for VK, Yandex Music, Spotify and others
-en: 40 things for the back and 38 hats got more detail
-en: Wings with three layers of feathers, a scythe that blinks
-#file Customisator-2.1.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 24980372 db68868406ff6e5b88d3fb785f9cf8ef7e63525e2d15a40ebb29e42f903d6e5f FSKlpxcCxL5WQpfx4AUFT0sT6sEAH69APD4thQ25KV18AKY--QfemcshWM7ys2T0jMdf-Ob2EegCtVXHsD29Ag
-#file Customisator-2.1.0-mc26.2.jar 26.2 24979278 0f35197b45e1782dcd89388bc4b700f86d983da96186b3b083ebdca61e99c718 bQF5KAeId-vIdtScuhq5TJ4MOaO3Use7ZoBhIgI00EX6MCI6-i3zlHfX6vk3_kpjqfPGKEU1twamQEecvMSXBg
-#file Customisator-2.1.0-mc26.3.jar 26.3 24982729 bc7a2a8b7316b698bde7a1fdaf27010ee9071324c6c5686773fbbdcc94a1271c Mb94min0_9JU0Qwd85tP7kfoGyZqiOgZoLsP0sTlmQuIdU4_1ag4_pWbRHYNallLSf_sOP12ZHLRaZDeHqkUBQ
+ru: Дракон стал настоящим: чешуя, рога, лапы, рычит
+ru: 10 мрачных аур: демон, жнец, кошмар, чёрный дракон
+ru: Консоль помнит сообщения после выхода из игры
+ru: Два щелчка по сообщению в консоли копируют его
+en: A real 3D dragon with scales, horns and claws
+en: 10 dark auras: demon, reaper, nightmare, black dragon
+#file Customisator-2.2.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27573453 e05af6091189d9ec4d659e215958310ee77ad4f9bbdfbcf08f6cb7bf457eec9a 4wNMwSeYCgNLcph8NIrz-Qhi-7DaOvKdGLhlzi3X4AnxpfpcZ5VC7uREwhqdsaN0WP9CK33W-k0RCtl8FnGCBA
+#file Customisator-2.2.0-mc26.2.jar 26.2 27572358 88bba3de8d1b81637e7f21aa6a01138929f3332428507f53bd5440313f33e393 YobVAFRsDodSO13GINSYet1DBfQtb5GGYLqQE2MfRAXKp64qangGhIuMf_fS8RvmwalM0Fq7Dibz5OZbbKHpBQ
+#file Customisator-2.2.0-mc26.3.jar 26.3 27575822 c33a28472b1e02d0b0be32ddc59bbf4c79bdf2d73d137a4dcc7a676ec07e3cd7 jEAg65OBk9trCzNpN_gFSKdJFc8tXssDHdVUvZR0zzryalr8oZtVrfWAPDxH3D3K8fBQUWiLXhbZNuku0XbwCQ
