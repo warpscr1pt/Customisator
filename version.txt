@@ -1,13 +1,13 @@
-2.0.3
+2.1.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: 15 новых вещей на спину и 12 на голову
-ru: Красные щупальца с огненными трещинами
-ru: Япония: тории, сакура, карпы кои, веера, бонсай
-ru: Акула кусает за голову, кот удачи машет лапкой
-en: 15 new things for the back and 12 for the head
-en: Red tentacles with burning cracks
-en: Japan: torii gate, sakura, koi carps, fans, bonsai
-en: A shark bites your head, a lucky cat waves its paw
-#file Customisator-2.0.3-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 21101447 2d561e95c235d4b1ea7e30422b95455197cd12de53c9887bcc7097cb497fd74c tJ-CXEEKLK-RDam-qV6yuiu2gxlggcg5kxLVtgnnkNhrK311ncjF6-Cp5DLIYMS_OSg-dXuNL8Wn9y7VULeNAA
-#file Customisator-2.0.3-mc26.2.jar 26.2 21100352 a1dac0aadbbc2192d736372f0e87161ab6f81fc98f48b5b5a7ecd01221b7b3ad Fdb2sM8UttnpmRRl86PqU3Tbmx1OQiTDx-Ntwc_8mEEt3xqp2mCaOq2mT5aA1UN0ZtdxwhvHSY-TrvkPHwplAA
-#file Customisator-2.0.3-mc26.3.jar 26.3 21103792 5217986c1bc47e3ecdd3d00b5f335c93055171cd584d7a5e85b073633a813dd2 AkoY33bnGFwLH6mCgfE-x4ByNDP9vIBpcLNe4rvX7vaQpj87y2lKc_CyCUOSnqDoWSG_QT7BL49iqnat6OnoAA
+ru: 15 аур: пламя, молнии, дракон. На бегу гаснут
+ru: Плеер для ВК, Яндекс Музыки, Spotify и других
+ru: 40 вещей на спине и 38 шапок стали подробнее
+ru: Крылья в три слоя перьев, у косы моргает глаз
+en: 15 auras: flame, lightning, dragon. They fade as you run
+en: A player for VK, Yandex Music, Spotify and others
+en: 40 things for the back and 38 hats got more detail
+en: Wings with three layers of feathers, a scythe that blinks
+#file Customisator-2.1.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 24980372 db68868406ff6e5b88d3fb785f9cf8ef7e63525e2d15a40ebb29e42f903d6e5f FSKlpxcCxL5WQpfx4AUFT0sT6sEAH69APD4thQ25KV18AKY--QfemcshWM7ys2T0jMdf-Ob2EegCtVXHsD29Ag
+#file Customisator-2.1.0-mc26.2.jar 26.2 24979278 0f35197b45e1782dcd89388bc4b700f86d983da96186b3b083ebdca61e99c718 bQF5KAeId-vIdtScuhq5TJ4MOaO3Use7ZoBhIgI00EX6MCI6-i3zlHfX6vk3_kpjqfPGKEU1twamQEecvMSXBg
+#file Customisator-2.1.0-mc26.3.jar 26.3 24982729 bc7a2a8b7316b698bde7a1fdaf27010ee9071324c6c5686773fbbdcc94a1271c Mb94min0_9JU0Qwd85tP7kfoGyZqiOgZoLsP0sTlmQuIdU4_1ag4_pWbRHYNallLSf_sOP12ZHLRaZDeHqkUBQ
