@@ -1,11 +1,13 @@
-2.0.2
+2.0.3
 https://github.com/warpscr1pt/Customisator/releases
-ru: Вкладка «Цуефа»: играй в камень, ножницы, бумагу
-ru: Топ победителей: кто выигрывает чаще всех
-ru: Новая аватарка мода и кнопка в Discord в Mod Menu
-en: A Rock Paper Scissors page in the menu
-en: Top winners: see who wins the most
-en: New mod icon, and a button to our Discord in Mod Menu
-#file Customisator-2.0.2-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 20120758 10ef7e4e9eaf1f73eff7b9d6f4b3d7086d3d2a536b8814f9cd3a0f8bacafc846 ChHhZAeWXddQHlWp3StzSaZ0MGdDcmyA2X0F25rTvvRjln31-wKcEuTmdE0smylOkwcO-VRYUoECeS-sw4i1AQ
-#file Customisator-2.0.2-mc26.2.jar 26.2 20119665 b5f10ae86764fe56c2e92c4df39bec92a44523ce4506673db69fd48948253026 hHFpzF66Hiau9i2jLv3KS5aLCel0rV0rGqWrKBGqKKO8W9pswuEPVU62dtbnfBhXo-qxzlECuGxw5Kg8VYYBBg
-#file Customisator-2.0.2-mc26.3.jar 26.3 20123105 7b7358d1ad150f5b07e8eaa9da165cdce355f2dd7afe927f400481a28e831e94 T2hXJYtkF5TFE99Hcm23vHweEprwpVDvIzkvs5nBW1VVWlins-TVqHNgrDB0tEBQSR_4B5CCfoSAA7PnDzlfAQ
+ru: 15 новых вещей на спину и 12 на голову
+ru: Красные щупальца с огненными трещинами
+ru: Япония: тории, сакура, карпы кои, веера, бонсай
+ru: Акула кусает за голову, кот удачи машет лапкой
+en: 15 new things for the back and 12 for the head
+en: Red tentacles with burning cracks
+en: Japan: torii gate, sakura, koi carps, fans, bonsai
+en: A shark bites your head, a lucky cat waves its paw
+#file Customisator-2.0.3-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 21101447 2d561e95c235d4b1ea7e30422b95455197cd12de53c9887bcc7097cb497fd74c tJ-CXEEKLK-RDam-qV6yuiu2gxlggcg5kxLVtgnnkNhrK311ncjF6-Cp5DLIYMS_OSg-dXuNL8Wn9y7VULeNAA
+#file Customisator-2.0.3-mc26.2.jar 26.2 21100352 a1dac0aadbbc2192d736372f0e87161ab6f81fc98f48b5b5a7ecd01221b7b3ad Fdb2sM8UttnpmRRl86PqU3Tbmx1OQiTDx-Ntwc_8mEEt3xqp2mCaOq2mT5aA1UN0ZtdxwhvHSY-TrvkPHwplAA
+#file Customisator-2.0.3-mc26.3.jar 26.3 21103792 5217986c1bc47e3ecdd3d00b5f335c93055171cd584d7a5e85b073633a813dd2 AkoY33bnGFwLH6mCgfE-x4ByNDP9vIBpcLNe4rvX7vaQpj87y2lKc_CyCUOSnqDoWSG_QT7BL49iqnat6OnoAA
