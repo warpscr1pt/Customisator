@@ -1,11 +1,11 @@
-2.4.0
+2.5.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: 16 новых эмоций для двоих: мечи, дуэль, снежки
-ru: Селфи с другом: три фото падают в screenshots
-ru: Танец вдвоём под свой фонк на светящемся полу
-ru: Новым эмоциям нужна версия 2.4.0 у вас обоих
-en: 16 new emotes for two: swords, duel, selfie, dance
-en: Both players need 2.4.0 for the new ones
-#file Customisator-2.4.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 27943877 7d2ba933b60261ce4e75d66286974fe2f3523019e19c14b09ccecb595b3ff58b L3faRvSjQHNveaL8tl0PETAau60XA5967Rw52aU6DJjm7E9fLbHP-DI5V33M5G04rkLi1oJlZ3isXbvyJcUHCw
-#file Customisator-2.4.0-mc26.2.jar 26.2 27942484 8f7378787e7cc6cab03616ccf38c1efd2f91d636860535fb45700282a475a876 IloPMxTQuNl2fyEY0dHnkPOwfR37AM6paKKCu8M38EI9oJtnvG4ygaYkWBLnUjRWMQEKo8A8feAyhhIUjIL3Cg
-#file Customisator-2.4.0-mc26.3.jar 26.3 27945978 f65f60f8135ad06f38fdaeafcbbeda1eb0a48a1a6566997d245d760df56d7933 JbbI72npOhZoDxO7Sud6Y5WlghpyMy3R4wi9TK_HyfsnB2QzSi8YLgQS2uGZMHPVlvSeXWclvRj4H3XYNhs4DQ
+ru: Канат, дуэль, мечи, подушки и снежки: играй кнопками
+ru: После боя реванш и счёт, кто кого
+ru: Новая вкладка «Любовь»: 8 эмоций для двоих
+ru: Новая девочка с зелёными глазами: «Изумруд»
+en: Rope, duel, swords, pillows, snowballs: play with keys
+en: New tab "Love" with 8 emotes, new head "Emerald"
+#file Customisator-2.5.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 28132772 29675e0f031ebfac5d689ab8608d768a65fa2378ddd4073f3314429c0682edc8 OlWt1CtsVMg2SgE2ezUZWRhVcrjwBk6Qc1kjZVfz-zehN0gn089SsRPURHEGxmK_jz2qJLc7fK41xEsxp4H-Cg
+#file Customisator-2.5.0-mc26.2.jar 26.2 28131324 38537359a27145c6a063f0dff7b2511aaf15ab03fb7f545e472b1ebfca8edccf rib1KNsNwIu0NW5YsiLjAVxB-0IkXHYSmPci17QnJifiTJuc1HCA9Xec4zVuna3ESADuviEqs3cxbaf0LpZgCg
+#file Customisator-2.5.0-mc26.3.jar 26.3 28134801 15d2b9830b4b7b9407c44565b55f691896a48afe9a9b7a2cbd5499ae5120230c fdJIsr4whU82s6FUc4NuM-7TW9siodT_DAP7nZfCFlDPLpEkVefvibUW75NXJIDHizpZ083jVq-Rpofq4ME4BA
