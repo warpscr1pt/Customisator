@@ -1,15 +1,9 @@
-2.7.9
+2.8.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Мод понимает /marry: у пар в браке своя вкладка «Брак», восемь эмоций
-en: The mod understands /marry: the married have a page of their own, eight emotes
-ru: Alt для взгляда со стороны можно сменить, включать одним нажатием или убрать
-en: The key to look at yourself (Alt) can be changed, pressed once or removed
-ru: Ремень не портит подгонку вещей на спине, мечи лежат на спине, пять монстров
-en: The belt no longer spoils the fitting, swords lie on the back, five monsters
-ru: Эмоции починены: меч и рюкзак не мешают обняться, руки там, где надо
-en: Emotes are fixed: swords and bags are not in the way, hands are where they belong
-ru: Air-Strafing работает и на FunnyMC, а на MineLegacy и через mlegacy.ru
-en: Air-Strafing also works on FunnyMC, and on MineLegacy through mlegacy.ru
-#file Customisator-2.7.9-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31850861 eafe3c7358e7643bfa3ad2cb00f8ae0f644f1fac02574b4628a07d12438bb69f LiU4mRx6_QmVCEa8LJlJ3cQCIf8NtlGIyyk03wpNREs5hEKq5zXjxjdyWp0aeRDG9OWrvrY7tzMdCGKHyKQtDw
-#file Customisator-2.7.9-mc26.2.jar 26.2 31849479 ff55d69162a6c83dc1ef1adc7ade8474ef6ef69b0210c5e2c4af703146d5aff5 qbsSktJ_nZ3Z3Nu9AkNOtad22erZP8siP6RwuqIJOUIdoM1dFeyv77AZ8Cp1swl4BkYGxe8kby7uPwruay5AAg
-#file Customisator-2.7.9-mc26.3.jar 26.3 31853178 c195826dd2235910ccbc63fff13cefd568f17d07381d475659d137be9f039e7f Dk_053zd9Vp8DWa9i7E4u2SoryMLKFWwO1KzF5uXPvWhl5tdhEkkq8m4cFGI8a1FYIoZn4-EvAQGiANTs59ZAQ
+ru: Новый танец «Фонк»: каждое движение точно в бочку, дрифт с неоновыми рулями, сальто
+en: A new phonk dance for two: every move on the drum, a drift with neon wheels, a somersault
+ru: Сцена с колонками, лазерами и эквалайзером, который показывает саму песню
+en: A stage with speakers, lasers and an equalizer that follows the song itself
+#file Customisator-2.8.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31861953 6de761bd11cd0c86806ef4c33fde032a5c8c4c157698e7ce0babf6e92dda576c o3bh12p4jdVDMO55dLEHJmuJO60KxCz9k14wyvft_uNe2PsVxHw01nq8R71tLr_5nEPO_V7FMcgdtSu9KLLFDQ
+#file Customisator-2.8.0-mc26.2.jar 26.2 31860563 b19fc7b5f262f30854c3cd8578321e36ccf3c7dabeca27f239a8af562f3ed847 vu3-nz0cs2kdsY6Eq76xgaJu-cQtBFPqoYJHz4PkVQvtXZcTjijaNk6tFBZPpmUVHROEPpk-pPrtsJRSG1ItBA
+#file Customisator-2.8.0-mc26.3.jar 26.3 31864261 bd98854c5e11bad6265ecc3805435e9eb8c7164c982db72b657e5165450aa077 AtoVN8trkAx3HipWwp6aj4OVno7SdfAumFaW51sF_9jSfEGVa3LtSsUafyWZ7vxYF3DVtwEj8fBoamjd1GEoDQ
