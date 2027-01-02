@@ -1,11 +1,11 @@
-2.5.0
+2.7.0
 https://github.com/warpscr1pt/Customisator/releases
-ru: Канат, дуэль, мечи, подушки и снежки: играй кнопками
-ru: После боя реванш и счёт, кто кого
-ru: Новая вкладка «Любовь»: 8 эмоций для двоих
-ru: Новая девочка с зелёными глазами: «Изумруд»
-en: Rope, duel, swords, pillows, snowballs: play with keys
-en: New tab "Love" with 8 emotes, new head "Emerald"
-#file Customisator-2.5.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 28132772 29675e0f031ebfac5d689ab8608d768a65fa2378ddd4073f3314429c0682edc8 OlWt1CtsVMg2SgE2ezUZWRhVcrjwBk6Qc1kjZVfz-zehN0gn089SsRPURHEGxmK_jz2qJLc7fK41xEsxp4H-Cg
-#file Customisator-2.5.0-mc26.2.jar 26.2 28131324 38537359a27145c6a063f0dff7b2511aaf15ab03fb7f545e472b1ebfca8edccf rib1KNsNwIu0NW5YsiLjAVxB-0IkXHYSmPci17QnJifiTJuc1HCA9Xec4zVuna3ESADuviEqs3cxbaf0LpZgCg
-#file Customisator-2.5.0-mc26.3.jar 26.3 28134801 15d2b9830b4b7b9407c44565b55f691896a48afe9a9b7a2cbd5499ae5120230c fdJIsr4whU82s6FUc4NuM-7TW9siodT_DAP7nZfCFlDPLpEkVefvibUW75NXJIDHizpZ083jVq-Rpofq4ME4BA
+ru: 8 новых жутких аур, старые стали подробнее
+ru: Общий топ в «Камень, ножницы, бумага»
+ru: Темы сохраняют небо, эмоция «Из кармана», новый фонк
+ru: Другие видят размер и место твоих вещей
+en: 8 new dark auras, one shared top, a new phonk dance
+en: Others now see the size and place of your items
+#file Customisator-2.7.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31157742 0eb728463a054d92cc038995cfb5784bb89765772d49631d0ee638d37c5fe090 kTx0l7BIu-2YDMy0Ai-VvJ00Bl7N7BuNv8P-jgLJ7IH9DOwsfA24waDXK95gmDvc8gx6k6HAOapP37LrodRIDw
+#file Customisator-2.7.0-mc26.2.jar 26.2 31156299 ad4bff14be0a65ad1d417b7e0acad4d903db9131d4fe62d1e072a4ac7420e865 CMioCH7u8ZSAp2Pt_ztJq3HKFfoSjIo6mcAX5hxOFAhzPAiCM9Fxnfp4cUuOpp1tSvGGVQHn4_mOyZbvFEnfAg
+#file Customisator-2.7.0-mc26.3.jar 26.3 31159764 c325b730c11eb8a854d5aa630f801c3ad702077cdd27ef3924c9c300247dc219 bnhKlS79TbCRy0GAC7BZ3fZ-H1UEFzcuFc6KaezDammW5qke3oJ4PKAeAuqEv5ixcriL_GNnZkWTVkgjWI63Ag
