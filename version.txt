@@ -1,7 +1,9 @@
-2.7.1
+2.7.3
 https://github.com/warpscr1pt/Customisator/releases
-ru: В танце «Фонк» теперь Danse Macabre от MoonDeity
-en: The phonk dance now plays Danse Macabre by MoonDeity
-#file Customisator-2.7.1-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31566585 b89fafb31524cacfceff872ce46a0bf202c27ba8b29bde26156898519e0e025f YjGCG1oyg7BlOsYaHD1w0H4WWE6156Lp5D9gI9lLsWQcffsG5ofCfBu7Ds-7ylSBNgbZbUsglp8CFqoBJebaAQ
-#file Customisator-2.7.1-mc26.2.jar 26.2 31565130 9ecd1343a001c9e5df6db84e918c7fd7adca7a75daea473fd47acdba182526a2 Lp7efDc0fZqnHZtPBEQLCDJPQTDDInck-iq_A-8enjd7u7VQ02OcXKIzTjxs00sl8HecynGQkqWwAICbAqM5Dg
-#file Customisator-2.7.1-mc26.3.jar 26.3 31568813 c82820908645c59433021ed7c3cccd06161fe978300f5447a96005a04ba798dc Gi8ahhbO6nWmi5KW3J1L5vpWBFlqL27nUMqGLezvdZChaaqnOeNljG4dBeE-1NKiOJpehdbKBy8-hFjuqfYZBg
+ru: Air-Strafing: разгон в воздухе. На серверах может быть бан
+en: Air-Strafing: gain speed in the air. Servers may ban for it
+ru: Эмоция «Покурить» вместо «Из кармана»
+en: The pocket emote is now just a smoke
+#file Customisator-2.7.3-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31411519 132214024cb500d143165485d5ed4bd66cf18c4c454b1eab8360ee426faaed3e KZKFHCQsNqp0ggCDbFUD9xNCPbuyVSeitklUa0iUtwOcC9BLhw9-XqwkN1D1bIjqLOI7L79W1xc-uVgN0qamAA
+#file Customisator-2.7.3-mc26.2.jar 26.2 31410018 3fff3851d2575923a1a551abddde8644b8b4c46d0b85eabf6b7972f3536bffc9 zC1Mb7VF3mdYrSXmL5rRxV4dkcnwZy9mxlEaNk9BBceMgIHYRPLUlWV6yy12TFwGmEZd1iOlolONvrptxMwyBQ
+#file Customisator-2.7.3-mc26.3.jar 26.3 31413696 ed529d6a9fad5a75bfa15061f45036e62e63db0d10868110b54e76040a6a73b8 4UdvRCXDHj-Wx35xyqDbosWNE3ueEcAgYMvmQmOvPWLdeUN78BzIADAI0YnJ4mh3AP_vN1DycXM_F33ZfMWvAg
