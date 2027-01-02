@@ -1,11 +1,7 @@
-2.7.0
+2.7.1
 https://github.com/warpscr1pt/Customisator/releases
-ru: 8 новых жутких аур, старые стали подробнее
-ru: Общий топ в «Камень, ножницы, бумага»
-ru: Темы сохраняют небо, эмоция «Из кармана», новый фонк
-ru: Другие видят размер и место твоих вещей
-en: 8 new dark auras, one shared top, a new phonk dance
-en: Others now see the size and place of your items
-#file Customisator-2.7.0-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31157742 0eb728463a054d92cc038995cfb5784bb89765772d49631d0ee638d37c5fe090 kTx0l7BIu-2YDMy0Ai-VvJ00Bl7N7BuNv8P-jgLJ7IH9DOwsfA24waDXK95gmDvc8gx6k6HAOapP37LrodRIDw
-#file Customisator-2.7.0-mc26.2.jar 26.2 31156299 ad4bff14be0a65ad1d417b7e0acad4d903db9131d4fe62d1e072a4ac7420e865 CMioCH7u8ZSAp2Pt_ztJq3HKFfoSjIo6mcAX5hxOFAhzPAiCM9Fxnfp4cUuOpp1tSvGGVQHn4_mOyZbvFEnfAg
-#file Customisator-2.7.0-mc26.3.jar 26.3 31159764 c325b730c11eb8a854d5aa630f801c3ad702077cdd27ef3924c9c300247dc219 bnhKlS79TbCRy0GAC7BZ3fZ-H1UEFzcuFc6KaezDammW5qke3oJ4PKAeAuqEv5ixcriL_GNnZkWTVkgjWI63Ag
+ru: В танце «Фонк» теперь Danse Macabre от MoonDeity
+en: The phonk dance now plays Danse Macabre by MoonDeity
+#file Customisator-2.7.1-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31566585 b89fafb31524cacfceff872ce46a0bf202c27ba8b29bde26156898519e0e025f YjGCG1oyg7BlOsYaHD1w0H4WWE6156Lp5D9gI9lLsWQcffsG5ofCfBu7Ds-7ylSBNgbZbUsglp8CFqoBJebaAQ
+#file Customisator-2.7.1-mc26.2.jar 26.2 31565130 9ecd1343a001c9e5df6db84e918c7fd7adca7a75daea473fd47acdba182526a2 Lp7efDc0fZqnHZtPBEQLCDJPQTDDInck-iq_A-8enjd7u7VQ02OcXKIzTjxs00sl8HecynGQkqWwAICbAqM5Dg
+#file Customisator-2.7.1-mc26.3.jar 26.3 31568813 c82820908645c59433021ed7c3cccd06161fe978300f5447a96005a04ba798dc Gi8ahhbO6nWmi5KW3J1L5vpWBFlqL27nUMqGLezvdZChaaqnOeNljG4dBeE-1NKiOJpehdbKBy8-hFjuqfYZBg
