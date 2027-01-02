@@ -1,9 +1,11 @@
-2.7.3
+2.7.5
 https://github.com/warpscr1pt/Customisator/releases
-ru: Air-Strafing: разгон в воздухе. На серверах может быть бан
-en: Air-Strafing: gain speed in the air. Servers may ban for it
+ru: Air-Strafing: разгон в прыжке со своей скоростью
+en: Air-Strafing: speed up in jumps, pick your speed
+ru: Работает в своём мире и на MineLegacy
+en: Works in your own world and on MineLegacy
 ru: Эмоция «Покурить» вместо «Из кармана»
 en: The pocket emote is now just a smoke
-#file Customisator-2.7.3-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31411519 132214024cb500d143165485d5ed4bd66cf18c4c454b1eab8360ee426faaed3e KZKFHCQsNqp0ggCDbFUD9xNCPbuyVSeitklUa0iUtwOcC9BLhw9-XqwkN1D1bIjqLOI7L79W1xc-uVgN0qamAA
-#file Customisator-2.7.3-mc26.2.jar 26.2 31410018 3fff3851d2575923a1a551abddde8644b8b4c46d0b85eabf6b7972f3536bffc9 zC1Mb7VF3mdYrSXmL5rRxV4dkcnwZy9mxlEaNk9BBceMgIHYRPLUlWV6yy12TFwGmEZd1iOlolONvrptxMwyBQ
-#file Customisator-2.7.3-mc26.3.jar 26.3 31413696 ed529d6a9fad5a75bfa15061f45036e62e63db0d10868110b54e76040a6a73b8 4UdvRCXDHj-Wx35xyqDbosWNE3ueEcAgYMvmQmOvPWLdeUN78BzIADAI0YnJ4mh3AP_vN1DycXM_F33ZfMWvAg
+#file Customisator-2.7.5-mc26.1-26.1.2.jar 26.1,26.1.1,26.1.2 31377174 c897deb9ac172c203e886249e2b827679ca08703d70019fe17551e7a165b20cd uaTFNXLWVmtpYbSCV5HQLTmmkBgipUGuq2qSFLvk4KLB1QNKPlRZ-2dZGZEIuVzLwtRnssGvHGXAipGJcBqSDg
+#file Customisator-2.7.5-mc26.2.jar 26.2 31375780 0247aabea02098c319ace8220c0f1febf60721e8938969e7eccee255c7608a30 eute5bzokeRYNLYeWiONTn7wYAZJyf3cIPJR80dfbYGxNceMp7uKeUaoe8DtZaXnmwq7co62D4-e_gKXhy-QBA
+#file Customisator-2.7.5-mc26.3.jar 26.3 31379459 d66b80ceaf2b7b1f40d3970215be0422e732b9b57ea353dc189326174b017571 6ONMzQNqvHaT4Q_hZuEDyWfKrQGIgUAToNMWozLxfbTLnuLzrhRFy6UcHsReiO-R7WY6WJU50kttPjKn1hwKCw
